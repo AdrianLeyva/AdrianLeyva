@@ -42,13 +42,6 @@ Collection of AnythingLLM custom agent skills.
 
 ---
 
-## 📊 GitHub stats
-
-![Adrián's GitHub stats](https://github-readme-stats.vercel.app/api?username=AdrianLeyva&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AdrianLeyva&layout=compact)
-
----
-
 ## 📫 Let's talk
 
 - 📧 aleyvaschz@gmail.com
