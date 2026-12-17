@@ -8,14 +8,14 @@
 
 ## 🚀 What I do
 
-- **Mobile:** Android (Kotlin/Java) & cross-platform apps with Flutter/Dart
+- **Mobile:** Android & iOS apps — native and cross-platform with Flutter/Dart (Kotlin/Java)
 - **Backend:** APIs and services in Go, Python, TypeScript/Node
 - **AI-powered products:** interfaces and agents that make software feel smarter
 - **Product-minded engineering:** from idea to a polished app people actually enjoy using
 
 ## 🛠️ Tech stack
 
-**Mobile:** Kotlin · Java · Flutter · Dart
+**Mobile:** Kotlin · Java · iOS · Flutter · Dart
 **Backend:** Go · Python · TypeScript · Node.js
 **Frontend / Web:** Vue · TypeScript · JavaScript
 **AI & Tools:** AnythingLLM · AI agents · Git · GitHub
