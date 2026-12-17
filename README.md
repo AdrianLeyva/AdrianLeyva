@@ -14,9 +14,9 @@ I'm a software engineer focused on mobile and backend development. I care about 
 
 ## What I do
 
-- **Mobile** Android and iOS apps, native and cross-platform with Flutter and Dart
-- **Backend** APIs and services in Go, Python, TypeScript, and Node.js
-- **AI products** interfaces and agents that help software feel more useful
+- **Mobile:** Android and iOS apps, native and cross-platform with Flutter and Dart
+- **Backend:** APIs and services in Go, Python, TypeScript, and Node.js
+- **AI products:** interfaces and agents that help software feel more useful
 
 ## Tech I use
 
@@ -41,15 +41,15 @@ I'm a software engineer focused on mobile and backend development. I care about 
 
 I write about software engineering, Android, mobile architecture, and what I learn building apps. You can read more on [my Medium blog](https://medium.com/@aleyvaschz).
 
-- [Data Persistence Strategies — Android](https://medium.com/@aleyvaschz/data-persistence-strategies-android-02849e480949) How to choose the right way to save data in an Android app.
-- [Content Provider in Android — Sharing Data Safely Across App Boundaries](https://medium.com/@aleyvaschz/content-provider-in-android-sharing-data-safely-across-app-boundaries-7601ebeb1cbc) What a Content Provider is and when to use one.
-- [Best Practices for UI Composables in Android](https://medium.com/@aleyvaschz/best-practices-for-ui-composables-in-android-229f3a7d6b7c) How to write Compose UI that stays simple and easy to test.
-- [Jetpack Compose Performance — What Actually Causes Janky Performance](https://medium.com/@aleyvaschz/jetpack-compose-performance-what-actually-causes-janky-performance-8b8207ece0c8) A hands-on look at recomposition and lazy list performance.
-- [Android — Clean Architecture 101](https://medium.com/@aleyvaschz) A simple start to Clean Architecture in Android.
+- [Data Persistence Strategies — Android](https://medium.com/@aleyvaschz/data-persistence-strategies-android-02849e480949): How to choose the right way to save data in an Android app.
+- [Content Provider in Android — Sharing Data Safely Across App Boundaries](https://medium.com/@aleyvaschz/content-provider-in-android-sharing-data-safely-across-app-boundaries-7601ebeb1cbc): What a Content Provider is and when to use one.
+- [Best Practices for UI Composables in Android](https://medium.com/@aleyvaschz/best-practices-for-ui-composables-in-android-229f3a7d6b7c): How to write Compose UI that stays simple and easy to test.
+- [Jetpack Compose Performance — What Actually Causes Janky Performance](https://medium.com/@aleyvaschz/jetpack-compose-performance-what-actually-causes-janky-performance-8b8207ece0c8): A hands-on look at recomposition and lazy list performance.
+- [Android — Clean Architecture 101](https://medium.com/@aleyvaschz): A simple start to Clean Architecture in Android.
 
 ## Let's talk 💬
 
-- **Email** aleyvaschz@gmail.com
-- **X** [@aleyvaschz](https://twitter.com/aleyvaschz)
+- **Email:** aleyvaschz@gmail.com
+- **X:** [@aleyvaschz](https://twitter.com/aleyvaschz)
 
 I'm currently open to remote Mobile, Backend, and Agentic AI roles. Feel free to reach out. I'd love to hear from you.
