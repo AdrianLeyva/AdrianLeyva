@@ -39,7 +39,7 @@ I'm a software engineer focused on mobile and backend development. I care about 
 
 ## Articles ✍️
 
-I write about software engineering, Android, mobile architecture, and what I learn building apps. You can read more on [my Medium blog](https://medium.com/@aleyvaschz).
+I write about software engineering and what I learn building apps. You can read more on [my Medium blog](https://medium.com/@aleyvaschz).
 
 | Article | What it is about |
 | --- | --- |
