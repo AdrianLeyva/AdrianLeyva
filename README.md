@@ -1,50 +1,43 @@
-# Hi there, I'm Adrián Leyva 👋
+# Hi, I'm Adrian Leyva
 
-**Senior Software Engineer** building products where design, technology, and AI meet. I love turning ideas into apps people enjoy. Open to remote roles.
+I'm a Senior Software Engineer. I build products where design, technology, and AI come together. I like turning ideas into apps people enjoy using. I'm open to remote roles.
 
-📍 Mérida, Yucatán, México · 🌎 Remote-friendly · 💼 Open to work
+Based in Merida, Yucatan, Mexico. I work remotely and I'm open to new opportunities.
 
----
+## What I do
 
-## 🚀 What I do
+- **Mobile:** Android and iOS apps, native and cross-platform with Flutter and Dart (Kotlin and Java)
+- **Backend:** APIs and services in Go, Python, TypeScript, and Node.js
+- **AI products:** interfaces and agents that help software feel more useful
+- **From idea to app:** I take a product from the first idea to something people can actually use
 
-- **Mobile:** Android & iOS apps — native and cross-platform with Flutter/Dart (Kotlin/Java)
-- **Backend:** APIs and services in Go, Python, TypeScript/Node
-- **AI-powered products:** interfaces and agents that make software feel smarter
-- **Product-minded engineering:** from idea to a polished app people actually enjoy using
+## Tech I use
 
-## 🛠️ Tech stack
+**Mobile:** Kotlin, Java, iOS, Flutter, Dart
+**Backend:** Go, Python, TypeScript, Node.js
+**Web:** Vue, TypeScript, JavaScript
+**AI and tools:** AnythingLLM, AI agents, Git, GitHub
 
-**Mobile:** Kotlin · Java · iOS · Flutter · Dart
-**Backend:** Go · Python · TypeScript · Node.js
-**Frontend / Web:** Vue · TypeScript · JavaScript
-**AI & Tools:** AnythingLLM · AI agents · Git · GitHub
-
----
-
-## ⭐ Featured projects
+## Some projects
 
 ### [zentry](https://github.com/AdrianLeyva/zentry)
-Network Scanner + AI powered, built with Flutter.
-> Scan, understand, and explore your network — with AI on top.
+A network scanner with AI, built with Flutter. It helps you scan, understand, and explore your network.
 
 ### [zryus-app](https://github.com/AdrianLeyva/zryus-app)
-Zyrus AI — interface for an AI product, built with Flutter/Dart.
+Zyrus AI. An interface for an AI product, built with Flutter and Dart.
 
 ### [gomock](https://github.com/AdrianLeyva/gomock)
-A generic, abstract mock-entity web API written in Go.
+A simple mock web API written in Go. It helps you test apps without a real backend.
 
 ### [workshop-technology](https://github.com/AdrianLeyva/workshop-technology)
-A series of hands-on courses to teach the technologies behind real software engineering projects. ⭐ 11 stars
+A set of hands-on courses that teach the tech behind real software projects.
 
 ### [anythingllm-agent-skills](https://github.com/AdrianLeyva/anythingllm-agent-skills)
-Collection of AnythingLLM custom agent skills.
+A collection of custom agent skills for AnythingLLM.
 
----
+## Let's talk
 
-## 📫 Let's talk
+- Email: aleyvaschz@gmail.com
+- X: [@aleyvaschz](https://twitter.com/aleyvaschz)
 
-- 📧 aleyvaschz@gmail.com
-- 🐦 [@aleyvaschz](https://twitter.com/aleyvaschz)
-
-> Currently open to remote Mobile / Android / Backend roles.
+I'm currently open to remote Mobile, Android, and Backend roles.
